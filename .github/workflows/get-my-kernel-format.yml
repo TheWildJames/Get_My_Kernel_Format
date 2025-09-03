@@ -2,12 +2,12 @@ name: Process boot.img from URL
 
 on:
   workflow_dispatch: # Allow manual triggering of the workflow
-    inputs:
+   inputs:
       boot_img_url:
         description: "URL to download the boot.img file"
         required: true
         type: string
-        #default: "https://filebin.net/gp05fto9lulm3qwg/boot.img"  # Default URL if not provided
+        default: "https://filebin.net/s30vp4ikhy28dmmv/boot.img"  # Default URL if not provided
 
 jobs:
   process-boot-img:
